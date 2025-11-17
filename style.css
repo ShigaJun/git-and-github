@@ -1,0 +1,22 @@
+/* ページ全体の基本設定 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f6f6f6;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 画像の見た目を確認しやすくする */
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid #ccc;
+    border-radius: 16px;
+    background-color: #ddd;
+}
